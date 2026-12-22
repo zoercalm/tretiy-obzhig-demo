@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="metrika.js"></script>
+<title>Запись на занятие, учебный сайт «Третий обжиг»</title>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<p class="notice"><strong>Учебный сайт для вебинара.</strong> Такой мастерской нет, настоящие данные не вводите. Действия на страницах записывает Яндекс Метрика.</p>
+<header class="top"><a class="brand" href="index.html">Третий обжиг</a></header>
+<main id="main" class="narrow">
+  <h1>Запись на занятие</h1>
+  <p class="lead">Придумайте любые имя, телефон и почту. Все поля обязательны.</p>
+  <form id="signup" name="signup" action="thanks.html" method="get" autocomplete="off">
+    <div class="field">
+      <label for="course">Занятие</label>
+      <select id="course" name="course" data-field="Занятие" data-error="Выберите занятие" required aria-describedby="course-error">
+        <option value="">Выберите из списка</option>
+        <option value="mug">Кружка за вечер, 2 900 ₽</option>
+        <option value="bowl">Миска на гончарном круге, 4 800 ₽</option>
+        <option value="paint">Роспись кобальтом, 3 400 ₽</option>
+      </select>
+      <p class="error" id="course-error"></p>
+    </div>
+    <div class="field">
+      <label for="name">Имя</label>
+      <input id="name" name="name" type="text" data-field="Имя" data-error="Впишите любое имя" required aria-describedby="name-error">
+      <p class="error" id="name-error"></p>
+    </div>
+    <div class="field">
+      <label for="phone">Телефон</label>
+      <p class="hint" id="phone-hint">Выдуманный, 11 цифр. Например, 8 000 000 00 00</p>
+      <input class="ym-disable-keys" id="phone" name="phone" type="tel" pattern="\D*(\d\D*){11}" data-field="Телефон" data-error="В номере должно быть 11 цифр, например 8 000 000 00 00" required aria-describedby="phone-hint phone-error">
+      <p class="error" id="phone-error"></p>
+    </div>
+    <div class="field">
+      <label for="email">Электронная почта</label>
+      <p class="hint" id="email-hint">Выдуманная. Например, test@example.com</p>
+      <input class="ym-disable-keys" id="email" name="email" type="email" data-field="Почта" data-error="Впишите адрес со знаком @, например test@example.com" required aria-describedby="email-hint email-error">
+      <p class="error" id="email-error"></p>
+    </div>
+    <div class="field">
+      <div class="check">
+        <input id="agree" name="agree" type="checkbox" data-field="Согласие" data-error="Отметьте этот пункт, чтобы отправить заявку" required aria-describedby="agree-error">
+        <label for="agree">Понимаю, что сайт учебный, и указываю выдуманные данные</label>
+      </div>
+      <p class="error" id="agree-error"></p>
+    </div>
+    <button class="button" type="submit">Отправить заявку</button>
+  </form>
+</main>
+<script src="site.js"></script>
+</body>
+</html>
